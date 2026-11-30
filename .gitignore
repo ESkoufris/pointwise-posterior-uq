@@ -1,0 +1,53 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, checkpoints, and heavy experiment outputs (keep out of Git & OneDrive sync)
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.csv
+*.parquet
+*.pkl
+
+# Slurm / HPC logs (Bunya)
+*.out
+*.err
+slurm-*.out
+slurm-*.err
+logs/
+
+# Experiment tracking
+wandb/
+mlruns/
+tensorboard/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
